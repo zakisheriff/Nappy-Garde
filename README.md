@@ -95,65 +95,6 @@ Nappy-Garde democratizes premium retail by offering **real-time inventory sync, 
 
 ---
 
-## 📁 Project Structure
-
-```
-Nappy-Garde/
-├── web/                          # Next.js 16 + React 19 Application
-│   ├── src/
-│   │   ├── app/                  # App Router Core
-│   │   │   ├── api/              # Serverless API Endpoints (GSheets, WhatsApp)
-│   │   │   ├── checkout/         # Multi-step Checkout Logic
-│   │   │   ├── products/         # Dynamic Catalog & Filtering
-│   │   │   └── cart/             # Shopping Cart Interface
-│   │   ├── lib/                  # Core Business Logic (googleSheets.ts)
-│   │   ├── components/           # Liquid Glass UI Components
-│   │   ├── context/              # Shopping Cart State Management
-│   │   └── styles/               # Pure CSS Design System
-│   └── public/                   # Static Brand Assets
-└── products_import.csv           # Legacy Product Data Source
-```
-
----
-
-## 🚀 Quick Start (Development)
-
-### Prerequisites
-
-- **Node.js** (v18+)
-- **Google Cloud Account** (Service Account with Sheets API v4 access)
-- **CallMeBot API Key** (for WhatsApp notifications)
-
-### 1. Clone & Install
-
-```bash
-git clone https://github.com/zakisheriff/Nappy-Garde.git
-cd web
-npm install
-```
-
-### 2. Environment Setup
-
-Create `web/.env.local`:
-
-```env
-GOOGLE_SERVICE_ACCOUNT_EMAIL=your-sa@project.iam.gserviceaccount.com
-GOOGLE_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\n..."
-GOOGLE_SHEET_ID=your-sheet-id
-CALLMEBOT_PHONE=your-whatsapp-phone
-CALLMEBOT_API_KEY=your-api-key
-```
-
-### 3. Launch
-
-```bash
-npm run dev
-```
-
-Visit **http://localhost:3000** 🍼
-
----
-
 ## 🎯 Key Features
 
 ### For Parents
@@ -197,8 +138,4 @@ Visit **http://localhost:3000** 🍼
 
 <p align="center">
 Made by <strong>Zaki Sheriff</strong>
-</p>
-
-<p align="center">
-<em>Because premium care starts with a premium experience.</em>
 </p>
