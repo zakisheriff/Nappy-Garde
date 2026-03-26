@@ -53,7 +53,7 @@ Nappy-Garde democratizes premium retail by offering **real-time inventory sync, 
 
 ---
 
-## 🎨 Apple-Inspired "Liquid Glass" Design
+## 🎨 Apple-Inspired Design
 
 - **Pure CSS Minimalist Aesthetics**  
   A completely custom styling system with no bloated frameworks—just raw CSS elegance following Apple's design language.
